@@ -1,0 +1,6 @@
+{
+  "name": "ToolNest — Smart Career, AI Resume & Global Finance Calculator Hub",
+  "description": "Interactive career and global finance calculator hub featuring ATS resume checking, AI resume builder, 2026 take-home salary & tax calculators, and freelance rate tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
