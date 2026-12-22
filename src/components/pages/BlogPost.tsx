@@ -187,6 +187,7 @@ export const BlogPost: React.FC<BlogPostProps> = ({ article, onBack, onSelectToo
               src={article.featuredImage}
               alt={article.title}
               referrerPolicy="no-referrer"
+              onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
               className="w-full h-full object-cover"
             />
           </div>

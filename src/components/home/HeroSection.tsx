@@ -114,11 +114,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onSelectTool }) => {
         </div>
 
         {/* Hero Visual Column */}
-        <div className="lg:col-span-5 relative bg-slate-900 min-h-[300px] lg:min-h-full">
+        <div className="lg:col-span-5 relative bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 min-h-[300px] lg:min-h-full">
           <img
             src="/src/assets/images/toolnest_hero_workspace_1797869489550.jpg"
             alt="ToolNest Career & Finance Workspace"
             referrerPolicy="no-referrer"
+            onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
             className="w-full h-full object-cover opacity-90"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent lg:hidden" />

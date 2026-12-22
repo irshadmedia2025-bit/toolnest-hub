@@ -79,6 +79,7 @@ export const BlogList: React.FC<BlogListProps> = ({ onSelectArticle }) => {
                   src={article.featuredImage}
                   alt={article.title}
                   referrerPolicy="no-referrer"
+                  onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300"
                 />
               </div>
