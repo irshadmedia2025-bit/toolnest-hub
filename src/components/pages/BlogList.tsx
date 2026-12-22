@@ -1,7 +1,55 @@
 import React, { useState } from 'react';
+import { 
+  FileCheck2, 
+  Calculator, 
+  Laptop, 
+  DollarSign, 
+  PenTool, 
+  PieChart, 
+  FileWarning, 
+  TrendingUp 
+} from 'lucide-react';
 import { BLOG_ARTICLES } from '../../data/blogArticles';
 import { BlogArticle } from '../../types';
 import { AdSenseSlot } from '../common/AdSenseSlot';
+
+function getArticleGradient(category: string): string {
+  switch (category) {
+    case 'Career & ATS':
+      return 'bg-gradient-to-br from-blue-700 via-indigo-700 to-slate-900';
+    case 'Global Tax & Finance':
+      return 'bg-gradient-to-br from-emerald-600 via-teal-700 to-slate-900';
+    case 'Freelance & Remote':
+      return 'bg-gradient-to-br from-indigo-700 via-purple-700 to-slate-900';
+    case 'Salary Negotiation':
+      return 'bg-gradient-to-br from-blue-700 via-emerald-600 to-slate-900';
+    default:
+      return 'bg-gradient-to-br from-slate-800 to-slate-950';
+  }
+}
+
+function getArticleIcon(slug: string) {
+  switch (slug) {
+    case 'how-to-pass-ai-ats-resume-scanners-2026':
+      return <FileCheck2 className="w-5 h-5 text-white" />;
+    case 'uae-vs-uk-vs-usa-2026-expat-take-home-salary-tax-guide':
+      return <Calculator className="w-5 h-5 text-white" />;
+    case 'top-high-paying-remote-jobs-2026-how-to-land-them':
+      return <Laptop className="w-5 h-5 text-white" />;
+    case 'how-to-price-freelance-services-without-undercharging':
+      return <DollarSign className="w-5 h-5 text-white" />;
+    case 'complete-guide-writing-winning-cover-letter-ai':
+      return <PenTool className="w-5 h-5 text-white" />;
+    case 'smart-tax-planning-tips-remote-workers-freelancers':
+      return <PieChart className="w-5 h-5 text-white" />;
+    case 'top-10-resume-mistakes-cv-rejected-instantly':
+      return <FileWarning className="w-5 h-5 text-white" />;
+    case 'how-to-negotiate-higher-starting-salary-2026':
+      return <TrendingUp className="w-5 h-5 text-white" />;
+    default:
+      return <FileCheck2 className="w-5 h-5 text-white" />;
+  }
+}
 
 interface BlogListProps {
   onSelectArticle: (article: BlogArticle) => void;
@@ -73,17 +121,21 @@ export const BlogList: React.FC<BlogListProps> = ({ onSelectArticle }) => {
             onClick={() => onSelectArticle(article)}
             className="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md transition-all flex flex-col overflow-hidden cursor-pointer group"
           >
-            {article.featuredImage && (
-              <div className="relative aspect-video w-full overflow-hidden bg-slate-100">
-                <img
-                  src={article.featuredImage}
-                  alt={article.title}
-                  referrerPolicy="no-referrer"
-                  onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
-                  className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300"
-                />
+            {/* Visual Banner with CSS Gradient and Lucide Icon */}
+            <div className={`relative h-36 w-full overflow-hidden ${getArticleGradient(article.category)} p-4 flex flex-col justify-between text-white`}>
+              <div className="flex items-center justify-between">
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-white/20 backdrop-blur-xs text-white">
+                  {article.category}
+                </span>
+                <span className="text-[11px] text-white/80 font-mono">{article.readTime}</span>
               </div>
-            )}
+              <div className="flex items-end justify-between">
+                <div className="w-9 h-9 rounded-xl bg-white/15 backdrop-blur-md flex items-center justify-center text-white border border-white/20 shadow-xs">
+                  {getArticleIcon(article.slug)}
+                </div>
+                <span className="text-[10px] text-white/70 font-medium">2026 Guide</span>
+              </div>
+            </div>
 
             <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
               <div>

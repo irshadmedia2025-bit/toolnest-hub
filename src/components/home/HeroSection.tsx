@@ -1,4 +1,5 @@
 import React from 'react';
+import { FileCheck2, Calculator, DollarSign, Sparkles, CheckCircle2 } from 'lucide-react';
 import { AdSenseSlot } from '../common/AdSenseSlot';
 
 interface HeroSectionProps {
@@ -113,19 +114,80 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onSelectTool }) => {
           </div>
         </div>
 
-        {/* Hero Visual Column */}
-        <div className="lg:col-span-5 relative bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 min-h-[300px] lg:min-h-full">
-          <img
-            src="/src/assets/images/toolnest_hero_workspace_1797869489550.jpg"
-            alt="ToolNest Career & Finance Workspace"
-            referrerPolicy="no-referrer"
-            onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
-            className="w-full h-full object-cover opacity-90"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent lg:hidden" />
-          <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-slate-900/80 backdrop-blur-md border border-slate-700/60 text-white text-xs">
-            <div className="font-bold text-emerald-400 mb-0.5">High Precision Career Engine</div>
-            <div className="text-slate-300 text-[11px]">Used by job seekers and independent contractors in over 40 countries.</div>
+        {/* Hero Visual Column (Clean CSS Gradient + Lucide Icons) */}
+        <div className="lg:col-span-5 relative bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 p-6 sm:p-8 flex flex-col justify-between overflow-hidden">
+          {/* Subtle background glow effect */}
+          <div className="absolute -top-16 -right-16 w-48 h-48 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-16 -left-16 w-48 h-48 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
+
+          {/* Top Pill */}
+          <div className="relative flex items-center justify-between mb-4">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 text-[11px] font-semibold border border-blue-400/20">
+              <Sparkles className="w-3.5 h-3.5 text-blue-400" />
+              Live Interactive Hub
+            </span>
+            <span className="text-[10px] text-slate-400 font-mono">2026 Engine</span>
+          </div>
+
+          {/* Feature Highlight Cards */}
+          <div className="relative space-y-3 my-auto">
+            {/* Card 1: ATS Scanner */}
+            <div className="p-3.5 rounded-xl bg-slate-800/80 backdrop-blur-md border border-slate-700/60 shadow-lg text-white">
+              <div className="flex items-center justify-between mb-1.5">
+                <div className="flex items-center gap-2">
+                  <div className="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                    <FileCheck2 className="w-4 h-4" />
+                  </div>
+                  <span className="text-xs font-bold">ATS Resume Score Scanner</span>
+                </div>
+                <span className="text-[11px] font-bold text-emerald-400 font-mono">94% Match</span>
+              </div>
+              <div className="w-full bg-slate-700/60 rounded-full h-1.5 overflow-hidden">
+                <div className="bg-emerald-500 h-full w-[94%]" />
+              </div>
+            </div>
+
+            {/* Card 2: 2026 Global Tax */}
+            <div className="p-3.5 rounded-xl bg-slate-800/80 backdrop-blur-md border border-slate-700/60 shadow-lg text-white">
+              <div className="flex items-center justify-between mb-1.5">
+                <div className="flex items-center gap-2">
+                  <div className="w-7 h-7 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center">
+                    <Calculator className="w-4 h-4" />
+                  </div>
+                  <span className="text-xs font-bold">2026 Global Take-Home</span>
+                </div>
+                <span className="text-[11px] font-bold text-blue-400 font-mono">0% Tax UAE</span>
+              </div>
+              <div className="flex items-center justify-between text-[10px] text-slate-400 font-mono">
+                <span>US · UK · UAE · Pakistan</span>
+                <span className="text-slate-300">Net Pay Instant Breakdown</span>
+              </div>
+            </div>
+
+            {/* Card 3: Freelance Pricing */}
+            <div className="p-3.5 rounded-xl bg-slate-800/80 backdrop-blur-md border border-slate-700/60 shadow-lg text-white">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <div className="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center">
+                    <DollarSign className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-bold">Freelance Rate &amp; Profit</div>
+                    <div className="text-[10px] text-slate-400">Target Take-Home &amp; Expenses</div>
+                  </div>
+                </div>
+                <span className="text-xs font-bold text-amber-400 font-mono">$135/hr</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Trust Note */}
+          <div className="relative pt-4 mt-4 border-t border-slate-700/60 flex items-center justify-between text-[11px] text-slate-400">
+            <span className="flex items-center gap-1.5">
+              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
+              100% Client-Side Privacy
+            </span>
+            <span className="text-slate-500">Zero Login Required</span>
           </div>
         </div>
       </section>

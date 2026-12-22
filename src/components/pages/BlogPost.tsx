@@ -1,6 +1,54 @@
 import React from 'react';
+import { 
+  FileCheck2, 
+  Calculator, 
+  Laptop, 
+  DollarSign, 
+  PenTool, 
+  PieChart, 
+  FileWarning, 
+  TrendingUp 
+} from 'lucide-react';
 import { BlogArticle } from '../../types';
 import { AdSenseSlot } from '../common/AdSenseSlot';
+
+function getArticleGradient(category: string): string {
+  switch (category) {
+    case 'Career & ATS':
+      return 'bg-gradient-to-br from-blue-700 via-indigo-700 to-slate-900';
+    case 'Global Tax & Finance':
+      return 'bg-gradient-to-br from-emerald-600 via-teal-700 to-slate-900';
+    case 'Freelance & Remote':
+      return 'bg-gradient-to-br from-indigo-700 via-purple-700 to-slate-900';
+    case 'Salary Negotiation':
+      return 'bg-gradient-to-br from-blue-700 via-emerald-600 to-slate-900';
+    default:
+      return 'bg-gradient-to-br from-slate-800 to-slate-950';
+  }
+}
+
+function getArticleIcon(slug: string) {
+  switch (slug) {
+    case 'how-to-pass-ai-ats-resume-scanners-2026':
+      return <FileCheck2 className="w-8 h-8 text-white" />;
+    case 'uae-vs-uk-vs-usa-2026-expat-take-home-salary-tax-guide':
+      return <Calculator className="w-8 h-8 text-white" />;
+    case 'top-high-paying-remote-jobs-2026-how-to-land-them':
+      return <Laptop className="w-8 h-8 text-white" />;
+    case 'how-to-price-freelance-services-without-undercharging':
+      return <DollarSign className="w-8 h-8 text-white" />;
+    case 'complete-guide-writing-winning-cover-letter-ai':
+      return <PenTool className="w-8 h-8 text-white" />;
+    case 'smart-tax-planning-tips-remote-workers-freelancers':
+      return <PieChart className="w-8 h-8 text-white" />;
+    case 'top-10-resume-mistakes-cv-rejected-instantly':
+      return <FileWarning className="w-8 h-8 text-white" />;
+    case 'how-to-negotiate-higher-starting-salary-2026':
+      return <TrendingUp className="w-8 h-8 text-white" />;
+    default:
+      return <FileCheck2 className="w-8 h-8 text-white" />;
+  }
+}
 
 interface BlogPostProps {
   article: BlogArticle;
@@ -180,18 +228,23 @@ export const BlogPost: React.FC<BlogPostProps> = ({ article, onBack, onSelectToo
           </div>
         </header>
 
-        {/* Featured Image */}
-        {article.featuredImage && (
-          <div className="w-full aspect-video rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/70">
-            <img
-              src={article.featuredImage}
-              alt={article.title}
-              referrerPolicy="no-referrer"
-              onError={(e) => { (e.currentTarget as HTMLElement).style.display = 'none'; }}
-              className="w-full h-full object-cover"
-            />
+        {/* Visual Topic Banner with CSS Gradient and Lucide Icon */}
+        <div className={`w-full rounded-2xl overflow-hidden ${getArticleGradient(article.category)} p-6 sm:p-8 text-white flex items-center justify-between shadow-xs mb-6`}>
+          <div className="space-y-1">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-white/80">
+              {article.category} · 2026 Deep-Dive Analysis
+            </span>
+            <div className="text-base sm:text-lg font-extrabold text-white">
+              {article.title}
+            </div>
+            <div className="text-xs text-white/70">
+              Authored by {article.author.name} · {article.readTime}
+            </div>
           </div>
-        )}
+          <div className="w-14 h-14 rounded-2xl bg-white/15 backdrop-blur-md flex items-center justify-center border border-white/20 shrink-0 hidden sm:flex shadow-xs">
+            {getArticleIcon(article.slug)}
+          </div>
+        </div>
 
         {/* Article Body */}
         <div className="prose prose-slate max-w-none pt-2">

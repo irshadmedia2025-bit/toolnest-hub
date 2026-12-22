@@ -12,7 +12,6 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       name: 'Marcus Vance',
       role: 'Former Lead Technical Recruiter & Career Strategist'
     },
-    featuredImage: '/src/assets/images/article_ats_resume_1797869489653.jpg',
     tags: ['ATS Optimization', 'AI Resume Screening', 'Keyword Matching', 'Job Search 2026'],
     content: `
 Applicant Tracking Systems (ATS) have undergone a radical transformation. In 2026, over 98% of Fortune 500 enterprises and 78% of mid-sized organizations deploy AI-driven parsing engines—including Greenhouse, Workday, Lever, and specialized LLM triage filters. These systems no longer merely perform rudimentary string matching; they evaluate contextual relevance, semantic proximity, and quantifiable business achievements.
@@ -68,7 +67,6 @@ ATS algorithms in 2026 reward quantifiable outcome verbs. Aim for at least one h
       name: 'Elena Rostova',
       role: 'International Tax Consultant & Mobility Analyst'
     },
-    featuredImage: '/src/assets/images/article_global_tax_finance_1797869488645.jpg',
     tags: ['Global Compensation', 'Expat Tax', 'UK vs UAE', 'US Take Home Pay'],
     content: `
 For international professionals and digital nomads, evaluating an employment offer requires looking past the nominal gross compensation figure. A $140,000 package in New York, a £95,000 offer in London, and an AED 420,000 package in Dubai yield radically different real take-home bank balances once local statutory taxes, social contributions, and mandatory insurances take their toll.
@@ -123,7 +121,6 @@ While the UAE provides unparalleled cash retention, consider expenses such as pr
       name: 'Devin Thorne',
       role: 'Remote Work Consultant & Future of Labor Author'
     },
-    featuredImage: '/src/assets/images/toolnest_hero_workspace_1797869489550.jpg',
     tags: ['Remote Careers', 'Tech Salaries', 'AI Engineering', 'Distributed Work'],
     content: `
 Despite periodic corporate return-to-office mandates, high-skilled distributed talent commands record compensation in 2026. Forward-thinking enterprises have discovered that maintaining borderless, asynchronous teams yields higher productivity and allows them to source elite domain specialists worldwide.
@@ -164,7 +161,6 @@ When applying for remote positions, the application volume is typically 5x to 10
       name: 'Claire Beauchamp',
       role: 'Creative Director & Independent Business Strategist'
     },
-    featuredImage: '/src/assets/images/toolnest_hero_workspace_1797869489550.jpg',
     tags: ['Freelance Pricing', 'Hourly Rates', 'Value-Based Pricing', 'Consulting'],
     content: `
 The most pervasive mistake made by independent consultants, designers, developers, and agency owners is basing freelance rates on a simple division of an old corporate salary (e.g., "$100,000 divided by 2,080 hours equals $48/hour").
@@ -219,7 +215,6 @@ Use the ToolNest Freelance Hourly Rate & Profit Calculator to find your exact ba
       name: 'Marcus Vance',
       role: 'Former Lead Technical Recruiter & Career Strategist'
     },
-    featuredImage: '/src/assets/images/article_ats_resume_1797869489653.jpg',
     tags: ['Cover Letter AI', 'Career Strategy', 'Job Applications', 'Hiring Trends'],
     content: `
 Ask any hiring manager what their biggest pet peeve is in 2026, and you will hear a universal answer: *low-effort, generic AI cover letters*. 
@@ -262,7 +257,6 @@ Using the ToolNest AI Cover Letter & Interview Prep Generator, you receive not o
       name: 'Elena Rostova',
       role: 'International Tax Consultant & Mobility Analyst'
     },
-    featuredImage: '/src/assets/images/article_global_tax_finance_1797869488645.jpg',
     tags: ['Freelance Tax', 'Home Office Deduction', 'Retirement Planning', 'Financial Health'],
     content: `
 Operating as a remote contractor, digital nomad, or self-employed specialist unlocks geographic freedom, but it also shifts statutory tax liability squarely onto your shoulders. Without proactive planning, freelancers frequently face unexpected end-of-year tax assessments that compromise cash flow.
@@ -303,7 +297,6 @@ Before accepting international client contracts, use our 2026 Global Take-Home S
       name: 'Marcus Vance',
       role: 'Former Lead Technical Recruiter & Career Strategist'
     },
-    featuredImage: '/src/assets/images/article_ats_resume_1797869489653.jpg',
     tags: ['Resume Advice', 'CV Mistakes', 'Recruiting Secrets', 'Career Growth'],
     content: `
 Recruiters review hundreds of resumes every single week. In reality, initial human screening takes an average of 6 to 8 seconds per candidate. If a resume contains visual clutter, formatting errors, or passive descriptions, it is swiftly rejected.
@@ -345,7 +338,6 @@ Avoid clichés like: *"Hardworking, detail-oriented professional seeking an exci
       name: 'Devin Thorne',
       role: 'Remote Work Consultant & Future of Labor Author'
     },
-    featuredImage: '/src/assets/images/article_global_tax_finance_1797869488645.jpg',
     tags: ['Salary Negotiation', 'Compensation', 'Career Advice', 'Job Offers'],
     content: `
 Negotiating your compensation is one of the highest-leverage financial actions you can take. A successful $15,000 base salary negotiation does not merely grant you an extra $1,250 every month—it compounds across all future percentage bonuses, retirement matches, and future baseline pay increases for the remainder of your career.
