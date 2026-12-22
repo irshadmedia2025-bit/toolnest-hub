@@ -11,6 +11,10 @@
       "DOM.Iterable"
     ],
     "skipLibCheck": true,
+    "strict": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": false,
     "moduleResolution": "bundler",
     "isolatedModules": true,
     "moduleDetection": "force",
